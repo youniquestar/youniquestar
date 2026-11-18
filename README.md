@@ -236,14 +236,14 @@
     </tr>
     <tr>
       <td>
-        <b>🤖 <a href="https://github.com/youniquestar/arduino-human-following-robot">Autonomous Human-Following Robot</a></b>
+        <b>🤖 <a href="https://github.com/youniquestar/human-following-robot">Autonomous Human-Following Robot</a></b>
         <br/>
         <sub>Sensor-fused differential-drive carriage</sub>
       </td>
       <td>
         Differential-drive autonomous mobile robot that detects, tracks, and follows human targets using <b>HC-SR04 ultrasonic distance ranging</b> and dual <b>infrared tracking sensors</b> with adaptive motor kinematics.
         <br/>
-        🔗 <a href="https://github.com/youniquestar/arduino-human-following-robot"><b>GitHub Repo</b></a> · <a href="https://youniquestar.github.io/projects/human-following-robot/"><b>Read Project Post</b></a>
+        🔗 <a href="https://github.com/youniquestar/human-following-robot"><b>GitHub Repo</b></a> · <a href="https://youniquestar.github.io/projects/human-following-robot/"><b>Read Project Post</b></a>
       </td>
       <td>
         <code>Arduino</code><br/>
@@ -274,21 +274,22 @@
     </tr>
     <tr>
       <td>
-        <b>💧 <a href="https://github.com/youniquestar/arduino-smart-irrigation-system">Smart Irrigation Controller</a></b>
+        <b>💧 <a href="https://github.com/youniquestar/IoT-Based-Smart-Irrigation-System">IoT-Based Smart Irrigation System</a></b>
         <br/>
-        <sub>Environment-aware automated agricultural system</sub>
+        <sub>Cloud-connected automated precision agriculture</sub>
       </td>
       <td>
-        Automated irrigation controller combining soil moisture sensing, <b>DHT11</b> microclimate telemetry, ambient light gating, water pump relay control, and a servo-swept sprinkler mechanism.
+        Autonomous smart irrigation system powered by <b>NodeMCU ESP8266</b> and <b>Blynk IoT</b>, combining soil moisture sensing, automated 5V relay pump actuation, and an <b>SG90 oscillating sprinkler nozzle</b> with live cloud telemetry.
         <br/>
-        🔗 <a href="https://github.com/youniquestar/arduino-smart-irrigation-system"><b>GitHub Repo</b></a> · <a href="https://youniquestar.github.io/projects/smart-irrigation/"><b>Read Project Post</b></a>
+        🔗 <a href="https://github.com/youniquestar/IoT-Based-Smart-Irrigation-System"><b>GitHub Repo</b></a> · <a href="https://youniquestar.github.io/projects/smart-irrigation/"><b>Read Project Post</b></a>
       </td>
       <td>
-        <code>Arduino</code><br/>
+        <code>NodeMCU ESP8266</code><br/>
+        <code>Blynk IoT</code><br/>
         <code>C++</code><br/>
         <code>Soil Moisture</code><br/>
-        <code>DHT11</code><br/>
-        <code>Relay Actuation</code>
+        <code>Relay & Pump</code><br/>
+        <code>SG90 Servo</code>
       </td>
     </tr>
   </tbody>
@@ -304,23 +305,24 @@
 
 | Category | Repository | Description |
 | :--- | :--- | :--- |
-| <b>Autonomous Mobile Robots</b> | <a href="https://github.com/youniquestar/arduino-obstacle-avoidance-robot">arduino-obstacle-avoidance-robot</a> | Autonomous mobile robot with servo-actuated ultrasonic radar scanning |
-| | <a href="https://github.com/youniquestar/arduino-line-following-obstacle-robot">arduino-line-following-obstacle-robot</a> | Dual-servo pan-tilt ultrasonic radar with IR optical line-tracking |
-| | <a href="https://github.com/youniquestar/arduino-human-following-robot">arduino-human-following-robot</a> | Differential-drive human follower with dual IR and ultrasonic fusion |
-| <b>Assistive & Smart Infrastructure</b> | <a href="https://github.com/youniquestar/arduino-smart-walking-stick">arduino-smart-walking-stick</a> | Assistive mobility cane for the visually impaired with acoustic/haptic cues |
-| | <a href="https://github.com/youniquestar/arduino-rfid-barrier-gate">arduino-rfid-barrier-gate</a> | 13.56MHz MFRC522 RFID access control with metal-gear servo gate |
-| | <a href="https://github.com/youniquestar/arduino-touchless-automatic-dustbin">arduino-touchless-automatic-dustbin</a> | Contactless hygienic trash can with ultrasonic sensing & SG90 actuation |
-| | <a href="https://github.com/youniquestar/arduino-smart-parking-assistant">arduino-smart-parking-assistant</a> | Ultrasonic automotive reverse parking assistant with multi-zone LED alert |
-| | <a href="https://github.com/youniquestar/arduino-police-light-siren">arduino-police-light-siren</a> | Emergency vehicle dual-strobe LED flasher and variable-pitch siren |
-| <b>Sensors & Instrumentation</b> | <a href="https://github.com/youniquestar/arduino-water-level-monitor">arduino-water-level-monitor</a> | Non-contact ultrasonic tank water depth monitor & overflow prevention |
-| | <a href="https://github.com/youniquestar/arduino-soil-moisture-detection">arduino-soil-moisture-detection</a> | Soil moisture sensing modules with calibration diagnostic tools |
-| | <a href="https://github.com/youniquestar/arduino-intruder-detection-alarm">arduino-intruder-detection-alarm</a> | Ultrasonic perimeter security alarm with multi-stage threat visualizer |
-| | <a href="https://github.com/youniquestar/arduino-smart-rain-detector">arduino-smart-rain-detector</a> | Meteorological rain alert with I2C LCD and capacitive touch acknowledge |
-| | <a href="https://github.com/youniquestar/arduino-ultrasonic-distance-meter">arduino-ultrasonic-distance-meter</a> | High-precision distance measurement with dynamic LED bar graph |
-| | <a href="https://github.com/youniquestar/arduino-displays-and-matrix">arduino-displays-and-matrix</a> | Visual display drivers: MAX7219 8x8 dot matrix, 7-segment, & I2C 16x2 LCD |
-| | <a href="https://github.com/youniquestar/arduino-ir-object-detection-system">arduino-ir-object-detection-system</a> | High-speed active infrared optical object detection with acoustic alert |
-| | <a href="https://github.com/youniquestar/arduino-clap-switch">arduino-clap-switch</a> | Acoustic clap switch with single/double-clap debounce state machines |
-| | <a href="https://github.com/youniquestar/arduino-traffic-lights">arduino-traffic-lights</a> | 3-state intersection traffic light controller with timed sequences |
+| <b>Autonomous Mobile Robots</b> | <a href="https://github.com/youniquestar/obstacle-avoidance-robot">obstacle-avoidance-robot</a> | Autonomous mobile robot with servo-actuated ultrasonic radar scanning |
+| | <a href="https://github.com/youniquestar/line-following-obstacle-robot">line-following-obstacle-robot</a> | Dual-servo pan-tilt ultrasonic radar with IR optical line-tracking |
+| | <a href="https://github.com/youniquestar/human-following-robot">human-following-robot</a> | Differential-drive human follower with dual IR and ultrasonic fusion |
+| <b>Assistive & Smart Infrastructure</b> | <a href="https://github.com/youniquestar/smart-walking-stick">smart-walking-stick</a> | Assistive mobility cane for the visually impaired with acoustic/haptic cues |
+| | <a href="https://github.com/youniquestar/rfid-barrier-gate">rfid-barrier-gate</a> | 12V DC worm gear motor & BTS7960 43A driver with MFRC522 RFID access control & dual limit switches |
+| | <a href="https://github.com/youniquestar/IoT-Based-Smart-Irrigation-System">IoT-Based-Smart-Irrigation-System</a> | Cloud-connected precision agriculture with NodeMCU, Blynk IoT, pump relay, & oscillating sprinkler |
+| | <a href="https://github.com/youniquestar/touchless-automatic-dustbin">touchless-automatic-dustbin</a> | Contactless hygienic trash can with ultrasonic sensing & SG90 actuation |
+| | <a href="https://github.com/youniquestar/smart-parking-assistant">smart-parking-assistant</a> | Ultrasonic automotive reverse parking assistant with multi-zone LED alert |
+| | <a href="https://github.com/youniquestar/police-light-siren">police-light-siren</a> | Emergency vehicle dual-strobe LED flasher and variable-pitch siren |
+| <b>Sensors & Instrumentation</b> | <a href="https://github.com/youniquestar/water-level-monitor">water-level-monitor</a> | Non-contact ultrasonic tank water depth monitor & overflow prevention |
+| | <a href="https://github.com/youniquestar/soil-moisture-detection">soil-moisture-detection</a> | Soil moisture sensing modules with calibration diagnostic tools |
+| | <a href="https://github.com/youniquestar/intruder-detection-alarm">intruder-detection-alarm</a> | Ultrasonic perimeter security alarm with multi-stage threat visualizer |
+| | <a href="https://github.com/youniquestar/smart-rain-detector">smart-rain-detector</a> | Meteorological rain alert with I2C LCD and capacitive touch acknowledge |
+| | <a href="https://github.com/youniquestar/ultrasonic-distance-meter">ultrasonic-distance-meter</a> | High-precision distance measurement with dynamic LED bar graph |
+| | <a href="https://github.com/youniquestar/displays-and-matrix">displays-and-matrix</a> | Visual display drivers: MAX7219 8x8 dot matrix, 7-segment, & I2C 16x2 LCD |
+| | <a href="https://github.com/youniquestar/ir-object-detection-system">ir-object-detection-system</a> | High-speed active infrared optical object detection with acoustic alert |
+| | <a href="https://github.com/youniquestar/clap-switch">clap-switch</a> | Acoustic clap switch with single/double-clap debounce state machines |
+| | <a href="https://github.com/youniquestar/traffic-lights">traffic-lights</a> | 3-state intersection traffic light controller with timed sequences |
 
 </details>
 
