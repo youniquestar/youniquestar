@@ -309,7 +309,7 @@
 | | <a href="https://github.com/youniquestar/line-following-obstacle-robot">line-following-obstacle-robot</a> | Dual-servo pan-tilt ultrasonic radar with IR optical line-tracking |
 | | <a href="https://github.com/youniquestar/human-following-robot">human-following-robot</a> | Differential-drive human follower with dual IR and ultrasonic fusion |
 | <b>Assistive & Smart Infrastructure</b> | <a href="https://github.com/youniquestar/smart-walking-stick">smart-walking-stick</a> | Assistive mobility cane for the visually impaired with acoustic/haptic cues |
-| | <a href="https://github.com/youniquestar/rfid-barrier-gate">rfid-barrier-gate</a> | 12V DC worm gear motor & BTS7960 43A driver with MFRC522 RFID access control & dual limit switches |
+| | <a href="https://github.com/youniquestar/autonomous-rfid-barrier-gate">autonomous-rfid-barrier-gate</a> | Arduino Nano RFID barrier gate with Toyota/DENSO wiper motor, BTS7960 driver, NC limits & obstruction safety |
 | | <a href="https://github.com/youniquestar/IoT-Based-Smart-Irrigation-System">IoT-Based-Smart-Irrigation-System</a> | Cloud-connected precision agriculture with NodeMCU, Blynk IoT, pump relay, & oscillating sprinkler |
 | | <a href="https://github.com/youniquestar/touchless-automatic-dustbin">touchless-automatic-dustbin</a> | Contactless hygienic trash can with ultrasonic sensing & SG90 actuation |
 | | <a href="https://github.com/youniquestar/smart-parking-assistant">smart-parking-assistant</a> | Ultrasonic automotive reverse parking assistant with multi-zone LED alert |
